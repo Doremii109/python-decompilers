@@ -1,5 +1,7 @@
 # Python Decompiler Comparison
 
+[Русский](README.ru.md) | English
+
 A quick comparison of some Python decompilers I've come across.
 
 > Telegram channel: https://t.me/doratools_channel
