@@ -14,6 +14,7 @@ A quick comparison of some Python decompilers I've come across.
 | [pychaos](https://pychaos.io/) | 3.11-3.15 | Better than pylingual, but not by much | Slightly better than pylingual |
 | [pycrune](https://github.com/hngocuyen/pycrune) | 3.8-3.15 | Needs testing. I'm too lazy to do it right now | ? |
 | [pycdc-rs](https://github.com/ejfkdev/pycdc) | 2.0-3.15 | Better handling than the other candidates | Best among these, but not the best overall |
+| [pycrefine](https://github.com/sahebbiswas/pycrefine) | 3.9-3.14 | Mediocre editing | Better than PyChaos in some ways |
 
 ---
 
@@ -44,12 +45,10 @@ A quick comparison of some Python decompilers I've come across.
 **Rating:** Honestly, no idea yet. Needs testing, but I'm too lazy for that right now.
 
 - Supported Python versions: `3.8-3.15`.
-- A new decompiler written in C#.
+- Written in C#.
 - `try/except` handling quality is still unknown.
 
-**Verdict:** This is a new project, so it definitely needs more testing. So far, it hasn't been performing very well. It failed to pass `tester.py` — while the other decompilers at least tried to decompile the bytecode, PyCrune simply crashed.
-
-Hopefully, the project gets more development and improves over time.
+**Verdict:** This is a new project, so it definitely needs more testing. So far, it hasn't been performing very well. It failed to pass `tester.py` — while the other decompilers at least tried to decompile the bytecode, PyCrune simply crashed. Hopefully, the project gets more development and improves over time.
 
 ### 4. [pycdc-rs](https://github.com/ejfkdev/pycdc)
 
@@ -61,11 +60,18 @@ Hopefully, the project gets more development and improves over time.
 - Best `try/except` handling among the decompilers reviewed here.
 - Despite its advantages, some code structures still get decompiled incorrectly.
 
-**Verdict:** The best decompiler among the ones reviewed here, but not necessarily the best overall.
+**Verdict:** The best decompiler among the ones reviewed here, but not necessarily the best overall. It's also worth mentioning that it's the only one that managed to decompile `tester.py` without errors. Apparently, this is a completely standalone project rather than a rewrite of [pycdc](https://github.com/zrax/pycdc), but I'm not entirely sure about that.
 
-It's also worth mentioning that it's the only one that managed to decompile `tester.py` without errors.
+### 5. [pycrefine](https://github.com/sahebbiswas/pycrefine)
+**Rating:** Better than PyChaos in certain scenarios.
 
-Apparently, this is a completely standalone project rather than a rewrite of [pycdc](https://github.com/zrax/pycdc), but I'm not entirely sure about that.
+- Supported Python versions: `3.9-3.14`.
+- Written in Python.
+- With some independent improvements, this project could become a very good decompiler, especially since it's written in Python.
+- `try/except` handling is better than PyChaos's.
+
+**Verdict:** It's decent for basic use, but not the best choice for decompiling heavily obfuscated code. With enough improvements, it could potentially become a very good alternative to pycdc-rs.
+
 
 ---
 
@@ -74,7 +80,8 @@ Apparently, this is a completely standalone project rather than a rewrite of [py
 | Rank | Project | Overall Rating |
 |:---:|---|---|
 | 🥇 | [pycdc-rs](https://github.com/ejfkdev/pycdc) | Best among those reviewed |
-| 🥈 | [PyChaos](https://pychaos.io/) | Good middle ground |
+| 🥈 | [pycrefine](https://github.com/sahebbiswas/pycrefine) | Good option |
+| 🥈 | [PyChaos](https://pychaos.io/) | Middle option |
 | 🥉 | [Pylingual](https://pylingual.io/) | Weak option |
 | ❔ | [PyCrune](https://github.com/hngocuyen/pycrune) | Not enough data |
 
